@@ -3,22 +3,22 @@
   "periods": {
     "last_3_months": {
       "species_totals": {
-        "Rat": 106,
-        "Mouse": 275,
+        "Rat": 104,
+        "Mouse": 269,
         "Possum": 32,
         "Mustelid": 2,
-        "All Species": 421,
+        "All Species": 413,
         "South Island Robin": 20,
         "Tomtit": 3
       },
       "trend": {
         "Rat": {
           "direction": "up",
-          "delta": 22
+          "delta": 20
         },
         "Mouse": {
           "direction": "down",
-          "delta": -9
+          "delta": -15
         },
         "Possum": {
           "direction": "down",
@@ -30,7 +30,7 @@
         },
         "All Species": {
           "direction": "down",
-          "delta": -3
+          "delta": -11
         },
         "South Island Robin": {
           "direction": "up",
@@ -43,21 +43,21 @@
       },
       "trend_context": {
         "current_period": {
-          "start": "2026-08-29",
-          "end": "2026-11-29",
+          "start": "2026-08-30",
+          "end": "2026-11-30",
           "species_totals": {
-            "Rat": 106,
-            "Mouse": 275,
+            "Rat": 104,
+            "Mouse": 269,
             "Possum": 32,
             "Mustelid": 2,
-            "All Species": 421,
+            "All Species": 413,
             "South Island Robin": 20,
             "Tomtit": 3
           }
         },
         "previous_period": {
-          "start": "2025-08-29",
-          "end": "2025-11-29",
+          "start": "2025-08-30",
+          "end": "2025-11-30",
           "species_totals": {
             "Rat": 84,
             "Mouse": 284,
@@ -112,8 +112,8 @@
       },
       "trend_context": {
         "current_period": {
-          "start": "2026-05-29",
-          "end": "2026-11-29",
+          "start": "2026-05-30",
+          "end": "2026-11-30",
           "species_totals": {
             "Rat": 257,
             "Mouse": 594,
@@ -125,8 +125,8 @@
           }
         },
         "previous_period": {
-          "start": "2025-05-29",
-          "end": "2025-11-29",
+          "start": "2025-05-30",
+          "end": "2025-11-30",
           "species_totals": {
             "Rat": 265,
             "Mouse": 485,
@@ -181,8 +181,8 @@
       },
       "trend_context": {
         "current_period": {
-          "start": "2025-11-29",
-          "end": "2026-11-29",
+          "start": "2025-11-30",
+          "end": "2026-11-30",
           "species_totals": {
             "Rat": 656,
             "Mouse": 984,
@@ -194,8 +194,8 @@
           }
         },
         "previous_period": {
-          "start": "2024-11-29",
-          "end": "2025-11-29",
+          "start": "2024-11-30",
+          "end": "2025-11-30",
           "species_totals": {
             "Rat": 642,
             "Mouse": 655,
@@ -676,7 +676,7 @@
       "trend_context": {
         "current_period": {
           "start": "2026-01-01",
-          "end": "2026-11-29",
+          "end": "2026-11-30",
           "species_totals": {
             "Rat": 611,
             "Mouse": 937,
@@ -689,7 +689,7 @@
         },
         "previous_period": {
           "start": "2025-01-01",
-          "end": "2025-11-29",
+          "end": "2025-11-30",
           "species_totals": {
             "Rat": 634,
             "Mouse": 640,
