@@ -5186,11 +5186,11 @@
       "week_end": "2026-12-06",
       "year": 2026,
       "species": {
-        "Rat": 0,
+        "Rat": 2,
         "Mouse": 0,
         "Possum": 0,
         "Mustelid": 0,
-        "All Species": 0,
+        "All Species": 2,
         "South Island Robin": 0,
         "Tomtit": 0
       }
