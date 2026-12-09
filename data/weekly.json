@@ -5201,11 +5201,11 @@
       "year": 2026,
       "species": {
         "Rat": 0,
-        "Mouse": 0,
-        "Possum": 0,
+        "Mouse": 4,
+        "Possum": 1,
         "Mustelid": 0,
-        "All Species": 0,
-        "South Island Robin": 3,
+        "All Species": 6,
+        "South Island Robin": 6,
         "Tomtit": 0
       }
     }
