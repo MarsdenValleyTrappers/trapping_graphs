@@ -3,26 +3,26 @@
   "periods": {
     "last_3_months": {
       "species_totals": {
-        "Rat": 105,
+        "Rat": 106,
         "Mouse": 256,
         "Possum": 33,
         "Mustelid": 2,
-        "All Species": 403,
+        "All Species": 404,
         "South Island Robin": 22,
         "Tomtit": 2
       },
       "trend": {
         "Rat": {
           "direction": "up",
-          "delta": 13
+          "delta": 11
         },
         "Mouse": {
           "direction": "down",
-          "delta": -20
+          "delta": -18
         },
         "Possum": {
           "direction": "down",
-          "delta": -19
+          "delta": -20
         },
         "Mustelid": {
           "direction": "down",
@@ -30,7 +30,7 @@
         },
         "All Species": {
           "direction": "down",
-          "delta": -26
+          "delta": -27
         },
         "South Island Robin": {
           "direction": "up",
@@ -43,27 +43,27 @@
       },
       "trend_context": {
         "current_period": {
-          "start": "2026-09-10",
-          "end": "2026-12-10",
+          "start": "2026-09-11",
+          "end": "2026-12-11",
           "species_totals": {
-            "Rat": 105,
+            "Rat": 106,
             "Mouse": 256,
             "Possum": 33,
             "Mustelid": 2,
-            "All Species": 403,
+            "All Species": 404,
             "South Island Robin": 22,
             "Tomtit": 2
           }
         },
         "previous_period": {
-          "start": "2025-09-10",
-          "end": "2025-12-10",
+          "start": "2025-09-11",
+          "end": "2025-12-11",
           "species_totals": {
-            "Rat": 92,
-            "Mouse": 276,
-            "Possum": 52,
+            "Rat": 95,
+            "Mouse": 274,
+            "Possum": 53,
             "Mustelid": 5,
-            "All Species": 429,
+            "All Species": 431,
             "South Island Robin": 13,
             "Tomtit": 1
           }
@@ -72,11 +72,11 @@
     },
     "last_6_months": {
       "species_totals": {
-        "Rat": 243,
+        "Rat": 244,
         "Mouse": 546,
         "Possum": 80,
         "Mustelid": 7,
-        "All Species": 889,
+        "All Species": 890,
         "South Island Robin": 51,
         "Tomtit": 3
       },
@@ -87,11 +87,11 @@
         },
         "Mouse": {
           "direction": "up",
-          "delta": 69
+          "delta": 67
         },
         "Possum": {
           "direction": "down",
-          "delta": -5
+          "delta": -7
         },
         "Mustelid": {
           "direction": "down",
@@ -99,7 +99,7 @@
         },
         "All Species": {
           "direction": "up",
-          "delta": 91
+          "delta": 87
         },
         "South Island Robin": {
           "direction": "up",
@@ -112,27 +112,27 @@
       },
       "trend_context": {
         "current_period": {
-          "start": "2026-06-10",
-          "end": "2026-12-10",
+          "start": "2026-06-11",
+          "end": "2026-12-11",
           "species_totals": {
-            "Rat": 243,
+            "Rat": 244,
             "Mouse": 546,
             "Possum": 80,
             "Mustelid": 7,
-            "All Species": 889,
+            "All Species": 890,
             "South Island Robin": 51,
             "Tomtit": 3
           }
         },
         "previous_period": {
-          "start": "2025-06-10",
-          "end": "2025-12-10",
+          "start": "2025-06-11",
+          "end": "2025-12-11",
           "species_totals": {
-            "Rat": 220,
-            "Mouse": 477,
-            "Possum": 85,
+            "Rat": 221,
+            "Mouse": 479,
+            "Possum": 87,
             "Mustelid": 8,
-            "All Species": 798,
+            "All Species": 803,
             "South Island Robin": 49,
             "Tomtit": 2
           }
@@ -141,26 +141,26 @@
     },
     "last_12_months": {
       "species_totals": {
-        "Rat": 651,
+        "Rat": 650,
         "Mouse": 982,
-        "Possum": 221,
+        "Possum": 218,
         "Mustelid": 21,
-        "All Species": 1913,
+        "All Species": 1909,
         "South Island Robin": 105,
         "Tomtit": 3
       },
       "trend": {
         "Rat": {
           "direction": "down",
-          "delta": -6
+          "delta": -11
         },
         "Mouse": {
           "direction": "up",
-          "delta": 311
+          "delta": 309
         },
         "Possum": {
           "direction": "down",
-          "delta": -52
+          "delta": -56
         },
         "Mustelid": {
           "direction": "up",
@@ -168,7 +168,7 @@
         },
         "All Species": {
           "direction": "up",
-          "delta": 274
+          "delta": 263
         },
         "South Island Robin": {
           "direction": "up",
@@ -181,27 +181,27 @@
       },
       "trend_context": {
         "current_period": {
-          "start": "2025-12-10",
-          "end": "2026-12-10",
+          "start": "2025-12-11",
+          "end": "2026-12-11",
           "species_totals": {
-            "Rat": 651,
+            "Rat": 650,
             "Mouse": 982,
-            "Possum": 221,
+            "Possum": 218,
             "Mustelid": 21,
-            "All Species": 1913,
+            "All Species": 1909,
             "South Island Robin": 105,
             "Tomtit": 3
           }
         },
         "previous_period": {
-          "start": "2024-12-10",
-          "end": "2025-12-10",
+          "start": "2024-12-11",
+          "end": "2025-12-11",
           "species_totals": {
-            "Rat": 657,
-            "Mouse": 671,
-            "Possum": 273,
+            "Rat": 661,
+            "Mouse": 673,
+            "Possum": 274,
             "Mustelid": 20,
-            "All Species": 1639,
+            "All Species": 1646,
             "South Island Robin": 49,
             "Tomtit": 2
           }
@@ -635,26 +635,26 @@
     },
     "2026": {
       "species_totals": {
-        "Rat": 620,
+        "Rat": 621,
         "Mouse": 954,
         "Possum": 207,
         "Mustelid": 20,
-        "All Species": 1838,
+        "All Species": 1839,
         "South Island Robin": 102,
         "Tomtit": 3
       },
       "trend": {
         "Rat": {
           "direction": "down",
-          "delta": -28
+          "delta": -33
         },
         "Mouse": {
           "direction": "up",
-          "delta": 295
+          "delta": 293
         },
         "Possum": {
           "direction": "down",
-          "delta": -36
+          "delta": -41
         },
         "Mustelid": {
           "direction": "up",
@@ -662,7 +662,7 @@
         },
         "All Species": {
           "direction": "up",
-          "delta": 254
+          "delta": 242
         },
         "South Island Robin": {
           "direction": "up",
@@ -676,26 +676,26 @@
       "trend_context": {
         "current_period": {
           "start": "2026-01-01",
-          "end": "2026-12-09",
+          "end": "2026-12-11",
           "species_totals": {
-            "Rat": 620,
+            "Rat": 621,
             "Mouse": 954,
             "Possum": 207,
             "Mustelid": 20,
-            "All Species": 1838,
+            "All Species": 1839,
             "South Island Robin": 102,
             "Tomtit": 3
           }
         },
         "previous_period": {
           "start": "2025-01-01",
-          "end": "2025-12-09",
+          "end": "2025-12-11",
           "species_totals": {
-            "Rat": 648,
-            "Mouse": 659,
-            "Possum": 243,
+            "Rat": 654,
+            "Mouse": 661,
+            "Possum": 248,
             "Mustelid": 18,
-            "All Species": 1584,
+            "All Species": 1597,
             "South Island Robin": 49,
             "Tomtit": 2
           }
