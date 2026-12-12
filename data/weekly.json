@@ -5174,9 +5174,9 @@
       "species": {
         "Rat": 2,
         "Mouse": 20,
-        "Possum": 0,
+        "Possum": 1,
         "Mustelid": 0,
-        "All Species": 22,
+        "All Species": 24,
         "South Island Robin": 0,
         "Tomtit": 0
       }
@@ -5186,11 +5186,11 @@
       "week_end": "2026-12-06",
       "year": 2026,
       "species": {
-        "Rat": 9,
-        "Mouse": 10,
+        "Rat": 10,
+        "Mouse": 14,
         "Possum": 1,
         "Mustelid": 0,
-        "All Species": 20,
+        "All Species": 26,
         "South Island Robin": 0,
         "Tomtit": 0
       }
@@ -5200,12 +5200,12 @@
       "week_end": "2026-12-13",
       "year": 2026,
       "species": {
-        "Rat": 1,
-        "Mouse": 4,
-        "Possum": 1,
+        "Rat": 2,
+        "Mouse": 5,
+        "Possum": 2,
         "Mustelid": 0,
-        "All Species": 7,
-        "South Island Robin": 6,
+        "All Species": 10,
+        "South Island Robin": 7,
         "Tomtit": 0
       }
     }
