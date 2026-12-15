@@ -5208,6 +5208,20 @@
         "South Island Robin": 7,
         "Tomtit": 0
       }
+    },
+    {
+      "week_start": "2026-12-14",
+      "week_end": "2026-12-20",
+      "year": 2026,
+      "species": {
+        "Rat": 2,
+        "Mouse": 2,
+        "Possum": 1,
+        "Mustelid": 0,
+        "All Species": 6,
+        "South Island Robin": 0,
+        "Tomtit": 0
+      }
     }
   ]
 }
