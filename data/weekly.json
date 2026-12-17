@@ -5215,10 +5215,10 @@
       "year": 2026,
       "species": {
         "Rat": 2,
-        "Mouse": 2,
-        "Possum": 1,
+        "Mouse": 7,
+        "Possum": 2,
         "Mustelid": 0,
-        "All Species": 6,
+        "All Species": 12,
         "South Island Robin": 0,
         "Tomtit": 0
       }
