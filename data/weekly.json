@@ -5228,11 +5228,11 @@
       "week_end": "2026-12-27",
       "year": 2026,
       "species": {
-        "Rat": 2,
-        "Mouse": 3,
+        "Rat": 4,
+        "Mouse": 5,
         "Possum": 3,
         "Mustelid": 0,
-        "All Species": 8,
+        "All Species": 12,
         "South Island Robin": 0,
         "Tomtit": 0
       }
