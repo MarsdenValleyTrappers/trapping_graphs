@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T12:12:08Z",
+  "generated_at": "2027-01-01T12:12:24Z",
   "project": {
     "name": "Marsden Valley Trapping Group",
     "about": {
@@ -19,11 +19,11 @@
         "kind": "raw_csv",
         "selected_source_path": "data/raw",
         "selected_source_reason": "fresh_api_fetch",
-        "file_count": 8,
+        "file_count": 9,
         "included_in_publish": true,
         "last_attempt_status": "fresh_fetch",
-        "last_attempted_at_utc": "2026-12-31T12:11:44Z",
-        "last_successful_fetch_at_utc": "2026-12-31T12:11:44Z",
+        "last_attempted_at_utc": "2027-01-01T12:12:05Z",
+        "last_successful_fetch_at_utc": "2027-01-01T12:12:05Z",
         "refresh_mode": "merge_recent",
         "query_names": [
           "recent_records",
@@ -34,7 +34,7 @@
           "age_days": 0.0,
           "fresh_days": 7,
           "stale_fallback_days": 10,
-          "reference_at_utc": "2026-12-31T12:11:44Z"
+          "reference_at_utc": "2027-01-01T12:12:05Z"
         }
       },
       "bird_sightings": {
@@ -44,15 +44,15 @@
         "selected_source_reason": "fresh_api_fetch",
         "included_in_publish": true,
         "last_attempt_status": "fresh_fetch",
-        "last_attempted_at_utc": "2026-12-31T12:12:05Z",
-        "last_successful_fetch_at_utc": "2026-12-31T12:12:05Z",
+        "last_attempted_at_utc": "2027-01-01T12:12:21Z",
+        "last_successful_fetch_at_utc": "2027-01-01T12:12:21Z",
         "row_count": 161,
         "freshness": {
           "status": "fresh",
           "age_days": 0.0,
           "fresh_days": 21,
           "stale_fallback_days": 31,
-          "reference_at_utc": "2026-12-31T12:12:05Z"
+          "reference_at_utc": "2027-01-01T12:12:21Z"
         }
       }
     },
@@ -126,7 +126,8 @@
     2023,
     2024,
     2025,
-    2026
+    2026,
+    2027
   ],
   "periods": [
     {
@@ -194,11 +195,17 @@
       "label": "2026",
       "type": "calendar_year",
       "year": 2026
+    },
+    {
+      "key": "2027",
+      "label": "2027",
+      "type": "calendar_year",
+      "year": 2027
     }
   ],
   "date_range": {
     "start": "2019-09-13",
-    "end": "2026-12-29"
+    "end": "2027-01-01"
   },
   "notes": {
     "includes_bird_sightings": true,
